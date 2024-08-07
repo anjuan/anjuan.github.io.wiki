@@ -1,4 +1,10 @@
 
+<img width="1478" alt="Screenshot 2024-08-07 at 11 09 53 AM" src="https://github.com/user-attachments/assets/264967dd-f396-43b7-8b6f-0e0470f2d9f9">
+
+
+![Current Stability Scores](https://github.com/user-attachments/assets/264967dd-f396-43b7-8b6f-0e0470f2d9f9)
+
+
 <img width="1109" alt="Mock Rewards Snapshot" src="https://github.com/user-attachments/assets/81b5a66b-95d6-4b80-b544-15f722326188">
 
 
