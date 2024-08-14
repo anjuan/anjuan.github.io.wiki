@@ -1,9 +1,6 @@
 
 <img width="1490" alt="Screenshot 2024-08-14 at 11 14 41 AM" src="https://github.com/user-attachments/assets/b34d5e51-d82e-4e1e-a263-4317d4c7cca8">
 
-
-
-
 <img width="1478" alt="Screenshot 2024-08-07 at 11 09 53 AM" src="https://github.com/user-attachments/assets/264967dd-f396-43b7-8b6f-0e0470f2d9f9">
 
 
