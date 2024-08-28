@@ -1,3 +1,4 @@
+![Stability Scores - August 28, 2024](https://github.com/user-attachments/assets/8df02f73-b6f8-46ed-b5d2-eed994122e05)
 
 <img width="1461" alt="Screenshot 2024-08-21 at 2 26 47 PM" src="https://github.com/user-attachments/assets/8893269f-3584-4437-991f-cef308d69242">
 
