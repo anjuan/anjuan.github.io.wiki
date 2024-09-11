@@ -1,3 +1,14 @@
+# Last 30 days
+
+<img width="1487" alt="Screenshot 2024-09-11 at 8 44 57 AM" src="https://github.com/user-attachments/assets/8e2c55b6-86b7-4121-9780-e26e44affeb1">
+
+
+
+## Last 7 days
+
+<img width="1489" alt="Screenshot 2024-09-11 at 8 41 14 AM" src="https://github.com/user-attachments/assets/c5100385-b5b7-415a-9687-52c8a8b24eaf">
+
+
 
 ![Screenshot 2024-09-03 at 7 25 08 PM](https://github.com/user-attachments/assets/8eb7da03-618c-4a17-bbe8-3f4641f1b73e)
 
