@@ -1,3 +1,8 @@
+# Wednesday, September 18, 2024 - Last 30 days
+
+![Screenshot 2024-09-18 at 11 46 54 AM](https://github.com/user-attachments/assets/a266bc42-5273-4cb3-ac49-2cddc4d735e0)
+
+
 # Last 30 days
 
 <img width="1487" alt="Screenshot 2024-09-11 at 8 44 57 AM" src="https://github.com/user-attachments/assets/8e2c55b6-86b7-4121-9780-e26e44affeb1">
